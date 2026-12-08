@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111717">
+    <meta name="description" content="A strategy arena for learning through IKS-inspired values and esports practice.">
+    <title>Ranniti — Play with purpose</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Ranniti home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RANNITI<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#arena">Arena</a>
+        <a href="#draft">Squad draft</a>
+        <a href="#practice">Daily practice</a>
+        <a href="#learn">The four values</a>
+      </nav>
+      <a class="nav-cta" href="#arena"><span class="live-dot"></span> Enter arena <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> INDIAN KNOWLEDGE SYSTEMS × ESPORTS</p>
+          <h1>Play with<br><span class="text-gradient">purpose.</span></h1>
+          <p class="hero-lede">A strategy arena where timeless ideas meet modern play. Sharpen your calls, build a balanced squad, and practise the habits behind your next great match.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#arena">Start a match <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#learn">Explore the values <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="history-note"><span aria-hidden="true">✳</span> Esports is contemporary. Ranniti connects it with ideas from IKS; it does not claim esports existed historically.</p>
+        </div>
+        <div class="arena-art" aria-label="Abstract arena illustration">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="arena-ring"><span class="ring-inner"></span><span class="ring-core">रणनीति</span></div>
+          <div class="art-label art-top"><span>01 / THINK</span><i></i></div>
+          <div class="art-label art-bottom"><i></i><span>02 / ADAPT</span></div>
+          <div class="art-caption">THE ARENA<br><b>IS YOURS</b></div>
+          <div class="art-coordinate">19°04' N<br>72°52' E</div>
+        </div>
+        <div class="hero-footer">
+          <span>01—04 <i class="footer-rule"></i> PRINCIPLES</span>
+          <span class="hero-scroll">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span>
+          <span class="hero-index">R / 2026</span>
+        </div>
+      </section>
+
+      <section class="score-strip" aria-label="Your progress">
+        <div><span class="metric-label">MATCHES PLAYED</span><strong id="matches-count">—</strong><span class="metric-foot">Keep learning every round</span></div>
+        <div><span class="metric-label">PERSONAL BEST</span><strong><span id="best-score">—</span><small> / 500</small></strong><span class="metric-foot">Captain's strategy score</span></div>
+        <div><span class="metric-label">SQUAD RATING</span><strong class="metric-squad" id="squad-rating">—</strong><span class="metric-foot">Five-player value coverage</span></div>
+        <div class="strip-aside"><span class="live-dot"></span><span>PROGRESS SAVED<br><b>ON THIS DEVICE ID</b></span></div>
+      </section>
+
+      <section class="content-section section-wrap" id="arena">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / CAPTAIN'S CALL</p><h2>Read the round.</h2></div>
+          <p>Five situations. One captain's seat. Make the call that balances clear thinking with care for your team.</p>
+        </div>
+        <div class="arena-card">
+          <div class="arena-card-top"><span class="pill"><span class="live-dot"></span> STRATEGY SIMULATOR</span><span class="round-count" id="round-count">ROUND 01 <i>/ 05</i></span></div>
+          <div class="quiz-content" id="quiz-content" aria-live="polite">
+            <div class="loading-state">Preparing your first round…</div>
+          </div>
+          <div class="arena-card-bottom"><span>NO TIMER. THINK IT THROUGH.</span><span>YUKTI <b>×</b> SAMATVA</span></div>
+        </div>
+        <details class="info-disclosure">
+          <summary><span>How is the match scored?</span><span class="disclosure-plus" aria-hidden="true">+</span></summary>
+          <p>Each of the five rounds is scored on the server: a considered call earns 100 points, for a maximum of 500. Your selected answers and feedback are saved as match history. Your score is never accepted from the browser.</p>
+        </details>
+      </section>
+
+      <section class="content-section draft-section" id="draft">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <div><p class="eyebrow">02 / BUILD YOUR LINEUP</p><h2>Draft with intent.</h2></div>
+            <p>Pick five from six players. Raw firepower isn't everything—cover the values that keep a team adaptable and together.</p>
+          </div>
+          <div class="draft-layout">
+            <div class="roster-grid" id="roster-grid"><div class="loading-state">Loading the roster…</div></div>
+            <aside class="draft-panel">
+              <div class="draft-panel-top"><span class="eyebrow">YOUR FIVE</span><span id="draft-counter">00 <i>/ 05</i></span></div>
+              <div class="draft-picks" id="draft-picks"><p class="empty-picks">Your lineup will appear here.<br>Choose five players to begin.</p></div>
+              <button class="button button-primary button-full" id="score-squad" disabled>Score my squad <span aria-hidden="true">→</span></button>
+              <div id="squad-result" class="squad-result" aria-live="polite"></div>
+              <p class="draft-footnote">Coverage is calculated from the roster's skill profile, not a user-entered score.</p>
+            </aside>
+          </div>
+          <div class="coverage-history" id="squad-history" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="content-section section-wrap" id="practice">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / SMALL WINS, DAILY</p><h2>Train the mindset.</h2></div>
+          <p>Progress isn't only made in the arena. Choose a small practice for today and build a rhythm that lasts.</p>
+        </div>
+        <div class="practice-header"><span id="practice-date">TODAY'S PRACTICE</span><span><b id="practice-progress">0 / 4</b> VALUES CHECKED IN</span></div>
+        <div class="practice-grid" id="practice-grid"><div class="loading-state">Loading today's practices…</div></div>
+      </section>
+
+      <section class="content-section values-section" id="learn">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <div><p class="eyebrow">04 / A FIELD GUIDE</p><h2>Four values.<br><span class="muted-heading">One better game.</span></h2></div>
+            <p>These are contemporary learning connections, not a claim that esports existed in ancient India. Open a value to explore how it can guide the way you practise and play.</p>
+          </div>
+          <div class="values-grid" id="values-grid"><div class="loading-state">Loading the field guide…</div></div>
+          <div class="closing-note"><span class="closing-mark">R</span><p><b>Ranniti</b> (रणनीति) is about the art of strategy. The best move is the one you can explain, learn from, and make together.</p><span class="closing-end">PLAY FAIR. PLAY ON.</span></div>
+        </div>
+      </section>
+
+      <section class="content-section history-section section-wrap" id="history">
+        <div class="section-heading">
+          <div><p class="eyebrow">YOUR JOURNEY</p><h2>Every round teaches.</h2></div>
+          <p>Your recent matches and squad drafts are stored in the Ranniti database and tied to an anonymous ID kept in this browser.</p>
+        </div>
+        <div class="history-columns">
+          <div><h3>Recent matches</h3><div id="match-history" class="history-list">Loading history…</div></div>
+          <div><h3>Recent drafts</h3><div id="draft-history" class="history-list">Loading drafts…</div></div>
+        </div>
+        <p class="privacy-note">No account or personal details required. Clearing this browser's site data will disconnect it from the saved anonymous profile.</p>
+      </section>
+    </main>
+
+    <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">R</span><span>RANNITI<span class="brand-dot">.</span></span></a><span>CONTEMPORARY PLAY. THOUGHTFUL PRACTICE.</span><a href="#home">BACK TO TOP ↑</a></footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
